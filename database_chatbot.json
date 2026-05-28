@@ -1,0 +1,21 @@
+{
+  "program_name": "Discipline Personal Program: Cardio and Skill Learning",
+  "target_harian": {
+    "kalori": "1800 - 2000 kkal",
+    "protein": "140 gram"
+  },
+  "strategi_nutrisi": [
+    {"sumber_protein": "Dada ayam, telur, daging sapi rendah lemak, tahu, tempe, dan susu protein."},
+    {"pola_makan": "Membagi porsi makan menjadi 3-4 kali sehari untuk memastikan penyerapan protein 140g maksimal."}
+  ],
+  "jadwal_olahraga_mingguan": {
+    "Senin": "Cardio Lari Pagi (Gg/Sirkuit) - Target Durasi: 30-45 Menit",
+    "Selasa": "Latihan Fisik Mandiri / Calisthenics (Push up, Pull up, Core)",
+    "Rabu": "Latihan Skill & Kardio Basket (Drilling dribble dan shooting)",
+    "Kamis": "Istirahat Aktif / Jalan Santai (Recovery)",
+    "Jumat": "Cardio Running (Speed/Interval session)",
+    "Sabtu": "Game Mandiri / Sparring Basket",
+    "Minggu": "Rest Day Total (Pemulihan Otot)"
+  },
+  "prinsip_konsistensi": "Membangun disiplin perilaku melalui pelacakan nutrisi yang ketat dan konsistensi latihan kardio tanpa kompromi."
+}
